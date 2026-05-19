@@ -1,0 +1,95 @@
+/* --- Estilos para la Cabecera --- */
+.main-header {
+    background-color: #0078d4; /* Azul corporativo */
+    color: white;
+    padding: 10px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo { font-size: 1.5em; font-weight: bold; }
+
+.nav-links { list-style: none; display: flex; align-items: center; margin: 0; padding: 0; }
+
+.nav-links li { margin-left: 20px; }
+
+.nav-links a { color: white; text-decoration: none; font-weight: 500; }
+
+.nav-links a:hover { text-decoration: underline; }
+
+.logout-link {
+    background: rgba(255,255,255,0.2);
+    padding: 5px 12px;
+    border-radius: 4px;
+}
+
+.user-info { font-size: 0.9em; opacity: 0.9; }
+/* --- Variables globales para facilitar cambios rápidos --- */
+:root {
+    --primary-color: #0078d4;    /* Azul SharePoint */
+    --secondary-color: #2b88d8;
+    --danger-color: #d83b01;
+    --bg-color: #f0f2f5;
+    --text-color: #333;
+    --border-radius: 8px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Contenedores genéricos --- */
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* --- Botones comunes --- */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary { background-color: var(--primary-color); color: white; }
+.btn-secondary { background-color: #6c757d; color: white; }
+.btn-danger { background-color: var(--danger-color); color: white; }
+
+.btn:hover { opacity: 0.9; transform: translateY(-1px); }
+
+/* --- Tablas --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th { background-color: #f8f9fa; }
